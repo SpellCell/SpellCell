@@ -1,6 +1,11 @@
 name: Generate contribution snake
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/snake.yml
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -14,12 +19,12 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Generate contribution graph snake
-        uses: Platane/snk@v3
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=EC4899&color_dots=1F1535,3B245D,6D3FA0,A78BFA,E9D5FF
+            dist/github-contribution-grid-snake-dark.svg?color_snake=EC4899&color_dots=1F1535,3B245D,6D3FA0,A78BFA,E9D5FF
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v4
