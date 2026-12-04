@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:3B1B67,70:7C3AED,100:EC4899&height=220&section=header&text=VIPUL%20RAJ&fontSize=60&fontColor=FFFFFF&fontAlignY=34&desc=FULL-STACK%20DEVELOPER%20%7C%20BUILDING%20REAL-WORLD%20SOFTWARE&descSize=14&descAlignY=57&fontFamily=Space%20Grotesk&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,35:3B1B67,70:7C3AED,100:EC4899&height=220&section=header&text=VIPUL%20RAJ&fontSize=60&fontColor=FFFFFF&fontAlignY=34&desc=BUILDING%20IDEAS%20INTO%20REAL-WORLD%20SOLUTIONS&descSize=14&descAlignY=57&fontFamily=Space%20Grotesk&animation=fadeIn"
     alt="Vipul Raj — Full-stack developer"
     width="100%"
   />
