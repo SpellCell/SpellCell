@@ -52,7 +52,7 @@ I enjoy taking an idea from a rough concept to a working application — designi
 **Backend & Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mongoose,firebase" alt="Node.js, Express, MongoDB, Mongoose and Firebase" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" alt="Node.js, Express, MongoDB and Firebase" />
 </p>
 
 **Tools & Platforms**
@@ -90,7 +90,6 @@ A full-stack inventory management project for handling and storing inventory rec
 
 **Tech:** HTML · CSS · JavaScript · MongoDB
 
-> Add the source repository and live-demo links here when you have confirmed public URLs. I have intentionally not guessed them.
 
 ### 🌿 Neem Leaf Edge Detection
 
